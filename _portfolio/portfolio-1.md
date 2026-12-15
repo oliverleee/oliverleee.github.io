@@ -1,6 +1,6 @@
 ---
 title: "Hand-aiming Catapult"
-excerpt: "A catapult that shoots rubbers, aiming at my hand so I can catch them from across a room <br/><img src='/images/catapult.jpeg' width="500">"
+excerpt: "A catapult that shoots rubbers, aiming at my hand so I can catch them from across a room <br/><img src='/images/catapult.jpeg' width='500'>"
 collection: portfolio
 date: 2023-10-01
 ---
